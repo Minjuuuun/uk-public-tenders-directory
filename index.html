@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UK Public Tenders Directory (306 Notices · Last 30 Days · 2026-12-10)</title>
+  <meta name="description" content="Search 306 UK public sector tenders from Find a Tender and Contracts Finder by CPV sector, region and buyer. Updated 2026-12-10." />
+  <link rel="canonical" href="https://minjuuuun.github.io/uk-public-tenders-directory/" />
+  <style>
+:root {
+  --bg: #faf9f6;
+  --surface: #ffffff;
+  --ink: #111827;
+  --muted: #4b5563;
+  --border: #e5e7eb;
+  --accent: #0f5132;
+  --accent-soft: #ecfdf5;
+  --accent-hover: #0a3622;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+header.top {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 16px 0;
+}
+.top-inner {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+}
+.brand { font-weight: 700; font-size: 16px; color: var(--ink); letter-spacing: -0.01em; }
+.brand span { color: var(--accent); }
+.nav { display: flex; gap: 18px; font-size: 14px; font-weight: 500; }
+.hero { padding: 40px 0 28px; border-bottom: 1px solid var(--border); }
+.eyebrow {
+  display: inline-block; font-size: 12px; font-weight: 600; text-transform: uppercase;
+  letter-spacing: 0.06em; color: var(--accent); background: var(--accent-soft);
+  padding: 4px 10px; border-radius: 999px; margin-bottom: 12px;
+}
+h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 38px); line-height: 1.15; letter-spacing: -0.025em; }
+.lead { margin: 0 0 22px; color: var(--muted); font-size: 16px; max-width: 720px; }
+.kpis {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 12px; margin: 20px 0 0;
+}
+.kpi {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px;
+}
+.kpi .val { font-size: 24px; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+.kpi .lbl { font-size: 12px; color: var(--muted); margin-top: 2px; }
+.cta-strip {
+  margin-top: 24px; background: #111827; color: #f9fafb; border-radius: 12px;
+  padding: 18px 22px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+}
+.cta-strip h2 { margin: 0 0 4px; font-size: 16px; color: #ffffff; }
+.cta-strip p { margin: 0; font-size: 13px; color: #d1d5db; }
+.cta-btns { display: flex; flex-wrap: wrap; gap: 10px; }
+.btn {
+  display: inline-block; padding: 9px 15px; border-radius: 8px; font-size: 13px; font-weight: 600;
+  border: 1px solid transparent; cursor: pointer;
+}
+.btn-primary { background: #10b981; color: #052e16; }
+.btn-primary:hover { background: #34d399; text-decoration: none; }
+.btn-ghost { background: transparent; color: #f9fafb; border-color: #4b5563; }
+.btn-ghost:hover { border-color: #9ca3af; text-decoration: none; }
+main { padding: 32px 0 56px; }
+.section-title { font-size: 20px; font-weight: 700; margin: 0 0 14px; letter-spacing: -0.015em; }
+.controls {
+  display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px;
+}
+.controls input, .controls select {
+  padding: 10px 13px; border: 1px solid var(--border); border-radius: 8px;
+  background: var(--surface); font-size: 14px; color: var(--ink);
+}
+.controls input { flex: 1 1 260px; }
+.table-wrap {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 10px; overflow-x: auto;
+}
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 11px 14px; border-bottom: 1px solid var(--border); }
+th { background: #f9fafb; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); font-weight: 600; }
+tr:last-child td { border-bottom: none; }
+.badge {
+  display: inline-block; font-size: 11px; padding: 2px 7px; border-radius: 999px;
+  background: #f3f4f6; color: #374151; margin: 2px 4px 2px 0; white-space: nowrap;
+}
+.badge-a { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+.grid-links {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; margin-bottom: 36px;
+}
+.card-link {
+  display: flex; justify-content: space-between; align-items: center;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 8px;
+  padding: 10px 14px; font-size: 14px; color: var(--ink);
+}
+.card-link:hover { border-color: var(--accent); text-decoration: none; }
+.card-link .cnt { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.meta-note { font-size: 12px; color: var(--muted); margin-top: 10px; }
+footer {
+  border-top: 1px solid var(--border); padding: 28px 0; font-size: 13px; color: var(--muted);
+}
+.crumb { font-size: 13px; color: var(--muted); margin-bottom: 12px; }
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "UK Public Sector Tenders, last 30 days (2026-12-10)", "description": "Deduplicated directory of 306 UK public tender notices by sector, region and buyer.", "url": "https://minjuuuun.github.io/uk-public-tenders-directory/", "license": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/", "dateModified": "2026-12-10"}</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="./index.html">UK Public Tenders <span>Directory</span></a>
+    <nav class="nav">
+      <a href="./index.html#search">Search Tenders</a>
+      <a href="./index.html#sectors">Sectors</a>
+      <a href="./index.html#regions">Regions</a>
+      <a href="./index.html#buyers">Buyers</a>
+      <a href="https://github.com/Minjuuuun/kdata-b2b-mcp-server" target="_blank" rel="noopener">API / MCP</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Find a Tender + Contracts Finder · Last 30 days · 2026-12-10</span>
+    <h1>UK Public Tenders Directory</h1>
+    <p class="lead">Search <strong>306</strong> deduplicated UK public-sector tender notices from the last 30 days — by sector, region and buying organisation. Built from the official government procurement APIs.</p>
+    <div class="kpis">
+      <div class="kpi"><div class="val">306</div><div class="lbl">Tender Notices (30d)</div></div>
+      <div class="kpi"><div class="val">174</div><div class="lbl">Worth £100k+</div></div>
+      <div class="kpi"><div class="val">£3.1bn</div><div class="lbl">Combined £100k+ Value</div></div>
+      <div class="kpi"><div class="val">187</div><div class="lbl">Buying Organisations</div></div>
+      <div class="kpi"><div class="val">223</div><div class="lbl">Deadline Still Ahead</div></div>
+    </div>
+    
+<div class="cta-strip">
+  <div>
+    <h2>Want all 306 tenders as a clean CSV, plus the 174 contracts worth £100k+?</h2>
+    <p>Deduplicated across Find a Tender and Contracts Finder, with CPV sector, buyer, region, value and deadline — ready for Excel or your CRM.</p>
+  </div>
+  <div class="cta-btns">
+    <a class="btn btn-primary" href="https://kdataworks.gumroad.com/" target="_blank" rel="noopener">Get Full Tenders CSV Pack</a>
+    <a class="btn btn-ghost" href="https://github.com/Minjuuuun/kdata-b2b-mcp-server" target="_blank" rel="noopener">Connect via MCP / Apify API</a>
+  </div>
+</div>
+  </div>
+</section>
+<main class="wrap">
+  <section id="search" style="margin-bottom:40px;">
+    <h2 class="section-title">Instant Tender Lookup</h2>
+    <div class="controls">
+      <input id="sq" type="search" placeholder="Search title, buyer or region (e.g. NHS, cleaning, Leeds, software)..." />
+      <select id="sf">
+        <option value="all">All values</option>
+        <option value="hv">£100k+ only</option>
+        <option value="open">Deadline still ahead</option>
+      </select>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Tender</th><th>Buyer</th><th>Region</th><th>Est. Value</th><th>Deadline</th></tr></thead>
+        <tbody id="sbody"><tr><td colspan="5" style="color:#6b7280;">Loading search index...</td></tr></tbody>
+      </table>
+    </div>
+    <p class="meta-note" id="smeta">Loading...</p>
+  </section>
+
+  <section id="sectors">
+    <h2 class="section-title">Browse by Sector (CPV)</h2>
+    <div class="grid-links"><a class="card-link" href="sector/health-social-work-services.html"><span>Health &amp; Social Work Services</span><span class="cnt">49</span></a><a class="card-link" href="sector/construction-works.html"><span>Construction Works</span><span class="cnt">46</span></a><a class="card-link" href="sector/architectural-engineering-inspection-services.html"><span>Architectural, Engineering &amp; Inspection Services</span><span class="cnt">31</span></a><a class="card-link" href="sector/business-legal-consulting-services.html"><span>Business, Legal &amp; Consulting Services</span><span class="cnt">23</span></a><a class="card-link" href="sector/repair-maintenance-services.html"><span>Repair &amp; Maintenance Services</span><span class="cnt">18</span></a><a class="card-link" href="sector/education-training-services.html"><span>Education &amp; Training Services</span><span class="cnt">18</span></a><a class="card-link" href="sector/sewage-refuse-environmental-services.html"><span>Sewage, Refuse &amp; Environmental Services</span><span class="cnt">17</span></a><a class="card-link" href="sector/transport-services.html"><span>Transport Services</span><span class="cnt">16</span></a><a class="card-link" href="sector/agricultural-forestry-services.html"><span>Agricultural &amp; Forestry Services</span><span class="cnt">11</span></a><a class="card-link" href="sector/construction-materials-structures.html"><span>Construction Materials &amp; Structures</span><span class="cnt">11</span></a><a class="card-link" href="sector/software-packages-information-systems.html"><span>Software Packages &amp; Information Systems</span><span class="cnt">10</span></a><a class="card-link" href="sector/it-services-software-development.html"><span>IT Services &amp; Software Development</span><span class="cnt">10</span></a><a class="card-link" href="sector/financial-insurance-services.html"><span>Financial &amp; Insurance Services</span><span class="cnt">9</span></a><a class="card-link" href="sector/electrical-machinery-lighting.html"><span>Electrical Machinery &amp; Lighting</span><span class="cnt">9</span></a><a class="card-link" href="sector/research-development-services.html"><span>Research &amp; Development Services</span><span class="cnt">8</span></a><a class="card-link" href="sector/transport-equipment-vehicles.html"><span>Transport Equipment &amp; Vehicles</span><span class="cnt">8</span></a><a class="card-link" href="sector/other-community-personal-services.html"><span>Other Community &amp; Personal Services</span><span class="cnt">8</span></a><a class="card-link" href="sector/medical-equipment-pharmaceuticals.html"><span>Medical Equipment &amp; Pharmaceuticals</span><span class="cnt">8</span></a><a class="card-link" href="sector/furniture-household-goods.html"><span>Furniture &amp; Household Goods</span><span class="cnt">7</span></a><a class="card-link" href="sector/recreational-cultural-sporting-services.html"><span>Recreational, Cultural &amp; Sporting Services</span><span class="cnt">6</span></a><a class="card-link" href="sector/security-fire-defence-equipment.html"><span>Security, Fire &amp; Defence Equipment</span><span class="cnt">5</span></a><a class="card-link" href="sector/hotel-restaurant-catering-services.html"><span>Hotel, Restaurant &amp; Catering Services</span><span class="cnt">5</span></a><a class="card-link" href="sector/supporting-auxiliary-transport-services.html"><span>Supporting &amp; Auxiliary Transport Services</span><span class="cnt">4</span></a><a class="card-link" href="sector/food-beverages-catering-supplies.html"><span>Food, Beverages &amp; Catering Supplies</span><span class="cnt">4</span></a><a class="card-link" href="sector/petroleum-fuel-energy-products.html"><span>Petroleum, Fuel &amp; Energy Products</span><span class="cnt">3</span></a><a class="card-link" href="sector/public-administration-defence-services.html"><span>Public Administration &amp; Defence Services</span><span class="cnt">3</span></a><a class="card-link" href="sector/industrial-machinery.html"><span>Industrial Machinery</span><span class="cnt">3</span></a><a class="card-link" href="sector/chemical-products.html"><span>Chemical Products</span><span class="cnt">2</span></a><a class="card-link" href="sector/musical-sports-leisure-goods.html"><span>Musical, Sports &amp; Leisure Goods</span><span class="cnt">2</span></a><a class="card-link" href="sector/postal-telecommunications-services.html"><span>Postal &amp; Telecommunications Services</span><span class="cnt">2</span></a><a class="card-link" href="sector/radio-tv-telecoms-equipment.html"><span>Radio, TV &amp; Telecoms Equipment</span><span class="cnt">2</span></a><a class="card-link" href="sector/clothing-footwear-uniforms.html"><span>Clothing, Footwear &amp; Uniforms</span><span class="cnt">2</span></a><a class="card-link" href="sector/leather-textile-materials.html"><span>Leather &amp; Textile Materials</span><span class="cnt">2</span></a><a class="card-link" href="sector/public-utilities.html"><span>Public Utilities</span><span class="cnt">2</span></a><a class="card-link" href="sector/office-computing-equipment.html"><span>Office &amp; Computing Equipment</span><span class="cnt">2</span></a><a class="card-link" href="sector/mining-construction-machinery.html"><span>Mining &amp; Construction Machinery</span><span class="cnt">1</span></a><a class="card-link" href="sector/agriculture-farming-forestry.html"><span>Agriculture, Farming &amp; Forestry</span><span class="cnt">1</span></a><a class="card-link" href="sector/real-estate-services.html"><span>Real Estate Services</span><span class="cnt">1</span></a><a class="card-link" href="sector/mining-raw-materials.html"><span>Mining &amp; Raw Materials</span><span class="cnt">1</span></a><a class="card-link" href="sector/laboratory-optical-equipment.html"><span>Laboratory &amp; Optical Equipment</span><span class="cnt">1</span></a><a class="card-link" href="sector/installation-services.html"><span>Installation Services</span><span class="cnt">1</span></a></div>
+  </section>
+
+  <section id="regions">
+    <h2 class="section-title">Browse by Region</h2>
+    <div class="grid-links"><a class="card-link" href="region/scotland.html"><span>Scotland</span><span class="cnt">95</span></a><a class="card-link" href="region/london.html"><span>London</span><span class="cnt">42</span></a><a class="card-link" href="region/lewes.html"><span>Lewes</span><span class="cnt">13</span></a><a class="card-link" href="region/east-midlands.html"><span>East Midlands</span><span class="cnt">12</span></a><a class="card-link" href="region/north-east.html"><span>North East</span><span class="cnt">11</span></a><a class="card-link" href="region/north-west.html"><span>North West</span><span class="cnt">10</span></a><a class="card-link" href="region/newry.html"><span>Newry</span><span class="cnt">9</span></a><a class="card-link" href="region/yorkshire-and-the-humber.html"><span>Yorkshire and the Humber</span><span class="cnt">9</span></a><a class="card-link" href="region/east-of-england.html"><span>East of England</span><span class="cnt">8</span></a><a class="card-link" href="region/kyiv.html"><span>Kyiv</span><span class="cnt">7</span></a><a class="card-link" href="region/south-east.html"><span>South East</span><span class="cnt">6</span></a><a class="card-link" href="region/thetford.html"><span>Thetford</span><span class="cnt">6</span></a><a class="card-link" href="region/united-kingdom-nationwide.html"><span>United Kingdom (nationwide)</span><span class="cnt">5</span></a><a class="card-link" href="region/south-west.html"><span>South West</span><span class="cnt">5</span></a><a class="card-link" href="region/birmingham.html"><span>Birmingham</span><span class="cnt">4</span></a><a class="card-link" href="region/england.html"><span>England</span><span class="cnt">4</span></a><a class="card-link" href="region/milton-keynes.html"><span>Milton Keynes</span><span class="cnt">4</span></a><a class="card-link" href="region/west-midlands.html"><span>West Midlands</span><span class="cnt">4</span></a><a class="card-link" href="region/wales.html"><span>Wales</span><span class="cnt">3</span></a><a class="card-link" href="region/enfield.html"><span>Enfield</span><span class="cnt">3</span></a><a class="card-link" href="region/newcastle-upon-tyne.html"><span>Newcastle upon Tyne</span><span class="cnt">2</span></a><a class="card-link" href="region/swindon.html"><span>Swindon</span><span class="cnt">2</span></a><a class="card-link" href="region/portsmouth.html"><span>Portsmouth</span><span class="cnt">2</span></a><a class="card-link" href="region/acton.html"><span>Acton</span><span class="cnt">2</span></a><a class="card-link" href="region/leicester.html"><span>Leicester</span><span class="cnt">2</span></a><a class="card-link" href="region/yeovil.html"><span>Yeovil</span><span class="cnt">2</span></a><a class="card-link" href="region/ilford.html"><span>Ilford</span><span class="cnt">2</span></a><a class="card-link" href="region/pontypool.html"><span>Pontypool</span><span class="cnt">2</span></a><a class="card-link" href="region/woking.html"><span>Woking</span><span class="cnt">2</span></a><a class="card-link" href="region/oxfordshire.html"><span>Oxfordshire</span><span class="cnt">2</span></a></div>
+  </section>
+
+  <section id="buyers">
+    <h2 class="section-title">Most Active Buyers</h2>
+    <div class="grid-links"><a class="card-link" href="buyer/london-borough-of-haringey.html"><span>London Borough of Haringey</span><span class="cnt">14</span></a><a class="card-link" href="buyer/east-sussex-county-council.html"><span>East Sussex County Council</span><span class="cnt">13</span></a><a class="card-link" href="buyer/newry-mourne-and-down-district-council-nmd.html"><span>Newry, Mourne and Down District Council (NMD)</span><span class="cnt">9</span></a><a class="card-link" href="buyer/chemonics-international-inc.html"><span>Chemonics International, Inc.</span><span class="cnt">8</span></a><a class="card-link" href="buyer/scottish-government.html"><span>Scottish Government</span><span class="cnt">8</span></a><a class="card-link" href="buyer/the-common-services-agency-more-commonly-known-as-public-services-delivery-scotland-psd-scotland.html"><span>The Common Services Agency (more commonly known as Public Services Delivery Scotland) (PSD Scotland)</span><span class="cnt">7</span></a><a class="card-link" href="buyer/thetford-town-council.html"><span>Thetford Town Council</span><span class="cnt">6</span></a><a class="card-link" href="buyer/london-borough-of-newham.html"><span>London Borough of Newham</span><span class="cnt">4</span></a><a class="card-link" href="buyer/happywoods-nursery.html"><span>Happywoods Nursery</span><span class="cnt">4</span></a><a class="card-link" href="buyer/ferrovial-bam-rail-systems.html"><span>Ferrovial BAM Rail Systems</span><span class="cnt">3</span></a><a class="card-link" href="buyer/teesside-university.html"><span>Teesside University</span><span class="cnt">3</span></a><a class="card-link" href="buyer/bmet-college.html"><span>BMet College</span><span class="cnt">3</span></a><a class="card-link" href="buyer/the-city-of-liverpool-college.html"><span>The City of Liverpool College</span><span class="cnt">3</span></a><a class="card-link" href="buyer/cambridgeshire-county-council.html"><span>Cambridgeshire County Council</span><span class="cnt">3</span></a><a class="card-link" href="buyer/milton-keynes-college.html"><span>Milton Keynes College</span><span class="cnt">3</span></a><a class="card-link" href="buyer/kier-transportation-limited.html"><span>Kier Transportation Limited</span><span class="cnt">3</span></a><a class="card-link" href="buyer/scottish-water.html"><span>Scottish Water</span><span class="cnt">3</span></a><a class="card-link" href="buyer/highlands-and-islands-enterprise.html"><span>Highlands and Islands Enterprise</span><span class="cnt">3</span></a><a class="card-link" href="buyer/north-ayrshire-council.html"><span>North Ayrshire Council</span><span class="cnt">2</span></a><a class="card-link" href="buyer/east-renfrewshire-council.html"><span>East Renfrewshire Council</span><span class="cnt">2</span></a><a class="card-link" href="buyer/kier-transportation-cp7-nwc.html"><span>Kier Transportation - CP7 NWC</span><span class="cnt">2</span></a><a class="card-link" href="buyer/kbs-maritime-ltd.html"><span>KBS Maritime Ltd</span><span class="cnt">2</span></a><a class="card-link" href="buyer/historic-environment-scotland.html"><span>Historic Environment Scotland</span><span class="cnt">2</span></a><a class="card-link" href="buyer/caledonian-maritime-assets-ltd-utility.html"><span>Caledonian Maritime Assets Ltd (Utility)</span><span class="cnt">2</span></a><a class="card-link" href="buyer/the-university-of-sheffield.html"><span>The University of Sheffield</span><span class="cnt">2</span></a><a class="card-link" href="buyer/scottish-police-authority.html"><span>Scottish Police Authority</span><span class="cnt">2</span></a><a class="card-link" href="buyer/derby-city-council.html"><span>Derby City Council</span><span class="cnt">2</span></a><a class="card-link" href="buyer/dundee-city-council.html"><span>Dundee City Council</span><span class="cnt">2</span></a><a class="card-link" href="buyer/bristol-city-council.html"><span>Bristol City Council</span><span class="cnt">2</span></a><a class="card-link" href="buyer/amey-defence-services-limited.html"><span>Amey Defence Services Limited</span><span class="cnt">2</span></a><a class="card-link" href="buyer/countess-of-chester-hospital-nhs-foundation-trust.html"><span>Countess of Chester Hospital NHS Foundation Trust</span><span class="cnt">2</span></a><a class="card-link" href="buyer/dumfries-and-galloway-council.html"><span>Dumfries and Galloway Council</span><span class="cnt">2</span></a><a class="card-link" href="buyer/bip-solutions-limited.html"><span>Bip Solutions Limited</span><span class="cnt">2</span></a><a class="card-link" href="buyer/south-lanarkshire-council.html"><span>South Lanarkshire Council</span><span class="cnt">2</span></a><a class="card-link" href="buyer/twyford-c-of-e-academies-trust.html"><span>Twyford C of E Academies Trust</span><span class="cnt">2</span></a><a class="card-link" href="buyer/the-city-of-edinburgh-council.html"><span>The City of Edinburgh Council</span><span class="cnt">2</span></a><a class="card-link" href="buyer/south-ayrshire-council.html"><span>South Ayrshire Council</span><span class="cnt">2</span></a><a class="card-link" href="buyer/eiffage-kier-jv-hs2-main-civils-works-lots-c2-c3.html"><span>Eiffage Kier JV HS2 Main Civils Works, Lots C2 &amp; C3</span><span class="cnt">2</span></a><a class="card-link" href="buyer/yeovil-college.html"><span>Yeovil College</span><span class="cnt">2</span></a><a class="card-link" href="buyer/east-ayrshire-council.html"><span>East Ayrshire Council</span><span class="cnt">2</span></a><a class="card-link" href="buyer/colchester-city-council.html"><span>Colchester City Council</span><span class="cnt">2</span></a><a class="card-link" href="buyer/east-dunbartonshire-council.html"><span>East Dunbartonshire Council</span><span class="cnt">2</span></a><a class="card-link" href="buyer/university-of-edinburgh.html"><span>University Of Edinburgh</span><span class="cnt">2</span></a><a class="card-link" href="buyer/scottish-enterprise.html"><span>Scottish Enterprise</span><span class="cnt">2</span></a><a class="card-link" href="buyer/shetland-islands-council.html"><span>Shetland Islands Council</span><span class="cnt">2</span></a><a class="card-link" href="buyer/north-east-london-nhs-foundation-trust.html"><span>North East London NHS Foundation Trust</span><span class="cnt">2</span></a><a class="card-link" href="buyer/perth-kinross-council.html"><span>Perth &amp; Kinross Council</span><span class="cnt">2</span></a><a class="card-link" href="buyer/mace-dragados.html"><span>Mace Dragados</span><span class="cnt">2</span></a><a class="card-link" href="buyer/aneurin-bevan-health-board.html"><span>Aneurin Bevan Health Board</span><span class="cnt">2</span></a><a class="card-link" href="buyer/comann-eachdraidh-eirisgeidh.html"><span>Comann Eachdraidh Eirisgeidh</span><span class="cnt">2</span></a><a class="card-link" href="buyer/north-lanarkshire-council.html"><span>North Lanarkshire Council</span><span class="cnt">2</span></a><a class="card-link" href="buyer/wwf-uk-world-wide-fund-for-nature-trading-limited.html"><span>Wwf-uk (world Wide Fund for Nature) Trading Limited</span><span class="cnt">2</span></a><a class="card-link" href="buyer/uk-atomic-energy-authority.html"><span>UK Atomic Energy Authority</span><span class="cnt">2</span></a><a class="card-link" href="buyer/nhs-greater-glasgow-and-clyde.html"><span>NHS Greater Glasgow and Clyde</span><span class="cnt">2</span></a><a class="card-link" href="buyer/dumfries-and-galloway-health-board.html"><span>Dumfries and Galloway Health Board</span><span class="cnt">2</span></a><a class="card-link" href="buyer/ng-homes.html"><span>Ng Homes</span><span class="cnt">1</span></a><a class="card-link" href="buyer/youth-futures-foundation-limited.html"><span>Youth Futures Foundation Limited</span><span class="cnt">1</span></a><a class="card-link" href="buyer/aberdeenshire-council.html"><span>Aberdeenshire Council</span><span class="cnt">1</span></a><a class="card-link" href="buyer/forestry-and-land-scotland.html"><span>Forestry and Land Scotland</span><span class="cnt">1</span></a><a class="card-link" href="buyer/london-borough-of-ealing-council.html"><span>London Borough of Ealing Council</span><span class="cnt">1</span></a></div>
+  </section>
+</main>
+<script>
+const TODAY = '2026-12-10';
+let DATA = [];
+const sbody = document.getElementById('sbody');
+const smeta = document.getElementById('smeta');
+const sq = document.getElementById('sq');
+const sf = document.getElementById('sf');
+function esc(s) {
+  return String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+}
+function render() {
+  const q = sq.value.trim().toLowerCase();
+  const f = sf.value;
+  let hits = 0;
+  const out = [];
+  for (const r of DATA) {
+    if (f === 'hv' && r[4] < 100000) continue;
+    if (f === 'open' && !(r[5] && r[5] >= TODAY)) continue;
+    if (q && !(r[0] + ' ' + r[1] + ' ' + r[2] + ' ' + r[3]).toLowerCase().includes(q)) continue;
+    hits++;
+    if (out.length < 60) {
+      out.push(`<tr><td><a href="${esc(r[6])}" target="_blank" rel="noopener nofollow"><strong>${esc(r[0])}</strong></a></td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td>${r[4] ? '£' + r[4].toLocaleString('en-GB') : '—'}</td><td>${esc(r[5] || '—')}</td></tr>`);
+    }
+  }
+  sbody.innerHTML = out.length ? out.join('') : '<tr><td colspan="5" style="color:#6b7280;">No matches. Try a sector, region or buyer page below.</td></tr>';
+  smeta.textContent = `Showing ${out.length} of ${hits.toLocaleString()} matches among ${DATA.length.toLocaleString()} tenders in the instant index (full dataset: 306 notices in the CSV pack).`;
+}
+fetch('./search_index.json').then(r => r.json()).then(d => { DATA = d; render(); })
+  .catch(() => { sbody.innerHTML = '<tr><td colspan="5">Browse the sector, region and buyer directories below.</td></tr>'; });
+sq.addEventListener('input', render);
+sf.addEventListener('change', render);
+</script>
+
+<footer>
+  <div class="wrap">
+    <p>Data source: Find a Tender Service and Contracts Finder (UK Government), public OCDS APIs, snapshot <strong>2026-12-10</strong>. Contains public sector information licensed under the Open Government Licence v3.0. Always check the official notice before bidding.</p>
+    <p>Maintained by <a href="https://apify.com/kdata-works" target="_blank" rel="noopener">kdata-works</a> · <a href="https://github.com/Minjuuuun/kdata-b2b-mcp-server" target="_blank" rel="noopener">Open-Source MCP Server</a> · <a href="https://kdataworks.gumroad.com/" target="_blank" rel="noopener">Cleaned B2B Data Packs</a></p>
+  </div>
+</footer>
+</body>
+</html>
